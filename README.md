@@ -184,45 +184,7 @@ SVOS follows a multi-layer application architecture.
 
 The project is organized into separate frontend portals and a backend application.
 
-```text
-SVOS/
-│
-├── frontend/
-│   │
-│   ├── index.html
-│   ├── about.html
-│   ├── services.html
-│   ├── contact.html
-│   │
-│   ├── citizen/
-│   │   └── Citizen Portal Pages
-│   │
-│   ├── officer/
-│   │   └── Officer Portal Pages
-│   │
-│   ├── admin/
-│   │   └── Admin Portal Pages
-│   │
-│   ├── css/
-│   │   └── Stylesheets
-│   │
-│   └── js/
-│       └── JavaScript Files
-│
-├── backend/
-│   │
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── server.js
-│   │
-│   ├── package.json
-│   └── .env
-│
-└── README.md
+
 ```
 
 *Note: This is a logical overview. Refer to the actual repository for the complete folder and file structure.*
@@ -243,16 +205,7 @@ Make sure you have installed:
 - Git
 - Visual Studio Code
 
-### Step 1: Clone the Repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
-### Step 2: Navigate to the Project
-
-```bash
-cd SVOS
-```
 
 ###
