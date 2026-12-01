@@ -180,30 +180,7 @@ SVOS follows a multi-layer application architecture.
 
 ---
 
-## 📂 Project Structure
 
-The project is organized into separate frontend portals and a backend application.
-
-
-```
-
-*Note: This is a logical overview. Refer to the actual repository for the complete folder and file structure.*
-
----
-
-## ⚙️ Installation & Setup
-
-Follow these steps to run the project locally.
-
-### Prerequisites
-
-Make sure you have installed:
-
-- Node.js
-- npm
-- MongoDB
-- Git
-- Visual Studio Code
 
 
 
